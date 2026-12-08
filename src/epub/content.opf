@@ -31,27 +31,27 @@
 		<dc:title id="title">The Jungle Book</dc:title>
 		<meta property="file-as" refines="#title">Jungle Book, The</meta>
 		<dc:subject id="subject-1">Short stories</dc:subject>
-		<dc:subject id="subject-2">Animals--Fiction</dc:subject>
-		<dc:subject id="subject-3">Jungles--Fiction</dc:subject>
-		<dc:subject id="subject-4">India--Fiction</dc:subject>
-		<dc:subject id="subject-5">Jungle animals--Fiction</dc:subject>
-		<dc:subject id="subject-6">Mowgli (Fictitious character)--Fiction</dc:subject>
-		<dc:subject id="subject-7">Adventure stories, English</dc:subject>
-		<dc:subject id="subject-8">Feral children--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85121813</meta>
+		<dc:subject id="subject-2">Animals--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2004003267</meta>
+		<dc:subject id="subject-3">Jungles--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">Unknown</meta>
+		<dc:subject id="subject-4">India--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008104233</meta>
+		<dc:subject id="subject-5">Jungle animals--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008106254</meta>
+		<dc:subject id="subject-6">Mowgli (Fictitious character)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">Unknown</meta>
+		<dc:subject id="subject-7">Adventure stories, English</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh85001077</meta>
+		<dc:subject id="subject-8">Feral children--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">sh2008120393</meta>
 		<meta property="schema:genre">Fiction</meta>
